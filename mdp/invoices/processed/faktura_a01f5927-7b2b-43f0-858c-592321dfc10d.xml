@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-a01f5927-7b2b-43f0-858c-592321dfc10d</id>
+<client>
+<name>Eco d.o.o.</name>
+<jib>4400555550003</jib>
+<email>fakture@eco.com</email>
+</client>
+<date>2026-04-29</date>
+<currency>CHF</currency>
+<items>
+<item><description>Web development</description><quantity>6</quantity><unitPrice>137.64</unitPrice></item><item><description>Transport</description><quantity>6</quantity><unitPrice>19.35</unitPrice></item><item><description>Licenca softvera</description><quantity>2</quantity><unitPrice>99.54</unitPrice></item>
+</items>
+</invoice>

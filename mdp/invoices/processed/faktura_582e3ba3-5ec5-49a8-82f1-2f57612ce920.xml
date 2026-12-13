@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-582e3ba3-5ec5-49a8-82f1-2f57612ce920</id>
+<client>
+<name>Digital Solutions</name>
+<jib>44AA123450099</jib>
+<email>fakture@digitalsolutions.com</email>
+</client>
+<date>2026-08-18</date>
+<currency>GBP</currency>
+<items>
+<item><description>Racunovodstvene usluge</description><quantity>20</quantity><unitPrice>20.37</unitPrice></item>
+</items>
+</invoice>

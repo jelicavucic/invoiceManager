@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-9b8334b9-d710-4afd-b3c0-0e68ced73976</id>
+<client>
+<name>Agro Impex</name>
+<jib>4400777770007</jib>
+<email>fakture@agroimpex.com</email>
+</client>
+<date>2026-08-09</date>
+<currency>GBP</currency>
+<items>
+<item><description>Web development</description><quantity>8</quantity><unitPrice>142.48</unitPrice></item><item><description>Hosting</description><quantity>19</quantity><unitPrice>51.86</unitPrice></item><item><description>Transport</description><quantity>2</quantity><unitPrice>181.09</unitPrice></item>
+</items>
+</invoice>

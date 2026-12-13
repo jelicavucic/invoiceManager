@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-b77e941a-d5d2-45ea-8324-e8de94009f4f</id>
+<client>
+<name>Balkan Trade</name>
+<jib>4400987650002</jib>
+<email>fakture@balkantrade.com</email>
+</client>
+<date>2025-11-04</date>
+<currency>EUR</currency>
+<items>
+<item><description>Dizajn usluge</description><quantity>11</quantity><unitPrice>14.12</unitPrice></item><item><description>Odrzavanje sistema</description><quantity>20</quantity><unitPrice>39.26</unitPrice></item>
+</items>
+</invoice>

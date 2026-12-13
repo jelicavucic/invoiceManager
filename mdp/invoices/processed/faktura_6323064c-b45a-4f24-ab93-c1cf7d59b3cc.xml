@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-6323064c-b45a-4f24-ab93-c1cf7d59b3cc</id>
+<client>
+<name>Tehnologix d.o.o.</name>
+<jib>4400123450001</jib>
+<email>fakture@tehnologix.com</email>
+</client>
+<date>2026-09-28</date>
+<currency>USD</currency>
+<items>
+<item><description>Racunovodstvene usluge</description><quantity>11</quantity><unitPrice>197.48</unitPrice></item><item><description>Hosting</description><quantity>18</quantity><unitPrice>113.27</unitPrice></item>
+</items>
+</invoice>

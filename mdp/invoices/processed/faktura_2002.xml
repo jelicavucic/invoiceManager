@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-2002</id>
+<client>
+<name>ETF Banja Luka</name>
+<jib>1234567891012</jib>
+<email>fakture@etfbanjaluka.com</email>
+</client>
+<date>2025-05-11</date>
+<currency>BAM</currency>
+<items>
+<item><description>Web development</description><quantity>12</quantity><unitPrice>55.3</unitPrice></item>
+</items>
+</invoice>

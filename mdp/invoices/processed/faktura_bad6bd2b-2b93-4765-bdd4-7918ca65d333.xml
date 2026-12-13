@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-bad6bd2b-2b93-4765-bdd4-7918ca65d333</id>
+<client>
+<name>ETF Banja Luka</name>
+<jib>1234567891012</jib>
+<email>fakture@etfbanjaluka.com</email>
+</client>
+<date>2025-06-09</date>
+<currency>GBP</currency>
+<items>
+<item><description>Licenca softvera</description><quantity>19</quantity><unitPrice>103.65</unitPrice></item><item><description>Web development</description><quantity>3</quantity><unitPrice>103.09</unitPrice></item><item><description>Konsultantske usluge</description><quantity>10</quantity><unitPrice>10.71</unitPrice></item>
+</items>
+</invoice>

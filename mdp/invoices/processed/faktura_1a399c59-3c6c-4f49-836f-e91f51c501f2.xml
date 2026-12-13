@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-1a399c59-3c6c-4f49-836f-e91f51c501f2</id>
+<client>
+<name>Agro Impex</name>
+<jib>4400777770007</jib>
+<email>fakture@agroimpex.com</email>
+</client>
+<date>2026-07-15</date>
+<currency>CHF</currency>
+<items>
+<item><description>Konsultantske usluge</description><quantity>6</quantity><unitPrice>55.59</unitPrice></item><item><description>Dizajn usluge</description><quantity>9</quantity><unitPrice>29.03</unitPrice></item><item><description>Web development</description><quantity>8</quantity><unitPrice>95.02</unitPrice></item>
+</items>
+</invoice>

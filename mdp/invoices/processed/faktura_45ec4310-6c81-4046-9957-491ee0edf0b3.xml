@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-45ec4310-6c81-4046-9957-491ee0edf0b3</id>
+<client>
+<name>Eco d.o.o.</name>
+<jib>4400555550003</jib>
+<email>fakture@eco.com</email>
+</client>
+<date>2026-05-28</date>
+<currency>CHF</currency>
+<items>
+<item><description>Licenca softvera</description><quantity>15</quantity><unitPrice>46.01</unitPrice></item><item><description>Dizajn usluge</description><quantity>18</quantity><unitPrice>20.35</unitPrice></item><item><description>Transport</description><quantity>12</quantity><unitPrice>78.5</unitPrice></item>
+</items>
+</invoice>

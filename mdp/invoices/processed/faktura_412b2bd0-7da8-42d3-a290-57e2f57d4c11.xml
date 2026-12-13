@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-412b2bd0-7da8-42d3-a290-57e2f57d4c11</id>
+<client>
+<name>Nova Gradnja a.d.</name>
+<jib>440011122</jib>
+<email>fakture@novagradnjaad.com</email>
+</client>
+<date>2026-08-30</date>
+<currency>GBP</currency>
+<items>
+<item><description>Transport</description><quantity>16</quantity><unitPrice>156.05</unitPrice></item><item><description>Dizajn usluge</description><quantity>13</quantity><unitPrice>143.25</unitPrice></item><item><description>Racunovodstvene usluge</description><quantity>11</quantity><unitPrice>36.97</unitPrice></item>
+</items>
+</invoice>

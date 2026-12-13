@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-2ab19c6e-3a1f-412e-9fcc-b78dff5eaefc</id>
+<client>
+<name>ETF Banja Luka</name>
+<jib>1234567891012</jib>
+<email>fakture@etfbanjaluka.com</email>
+</client>
+<date>2026-03-13</date>
+<currency>EUR</currency>
+<items>
+<item><description>Racunovodstvene usluge</description><quantity>3</quantity><unitPrice>109.41</unitPrice></item><item><description>Racunovodstvene usluge</description><quantity>17</quantity><unitPrice>142.54</unitPrice></item><item><description>Racunovodstvene usluge</description><quantity>6</quantity><unitPrice>7.92</unitPrice></item>
+</items>
+</invoice>

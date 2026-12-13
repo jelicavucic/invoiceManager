@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-39f00870-28ad-4e71-bf45-6373d0557212</id>
+<client>
+<name>Eco d.o.o.</name>
+<jib>4400555550003</jib>
+<email>fakture@eco.com</email>
+</client>
+<date>2025-07-24</date>
+<currency>EUR</currency>
+<items>
+<item><description>Licenca softvera</description><quantity>11</quantity><unitPrice>42.27</unitPrice></item>
+</items>
+</invoice>

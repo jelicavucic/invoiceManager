@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-c07f798a-e9ac-43f5-8279-0771654acc1c</id>
+<client>
+<name>Tehnologix d.o.o.</name>
+<jib>4400123450001</jib>
+<email>fakture@tehnologix.com</email>
+</client>
+<date>2026-06-03</date>
+<currency>GBP</currency>
+<items>
+<item><description>Dizajn usluge</description><quantity>12</quantity><unitPrice>143.98</unitPrice></item><item><description>Web development</description><quantity>1</quantity><unitPrice>151.09</unitPrice></item>
+</items>
+</invoice>

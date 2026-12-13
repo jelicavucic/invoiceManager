@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-2077</id>
+<client>
+<name>Tehnologix d.o.o.</name>
+<jib>4400123450001</jib>
+<email>fakture@tehnologix.com</email>
+</client>
+<date>2026-07-05</date>
+<currency>USD</currency>
+<items>
+<item><description>Transport</description><quantity>-6</quantity><unitPrice>195.29</unitPrice></item>
+</items>
+</invoice>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-2c20b902-c2a5-4b3a-9890-85816c7e2c2b</id>
+<client>
+<name>Express Dostava</name>
+<jib>4400222220004</jib>
+<email>fakture@expressdostava.com</email>
+</client>
+<date>2025-10-04</date>
+<currency>GBP</currency>
+<items>
+<item><description>Hosting</description><quantity>9</quantity><unitPrice>137.97</unitPrice></item>
+</items>
+</invoice>

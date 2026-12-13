@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-2098</id>
+<client>
+<name>ETF Banja Luka</name>
+<jib>1234567891012</jib>
+<email>etfbanjalukaATexample.com</email>
+</client>
+<date>2025-08-10</date>
+<currency>USD</currency>
+<items>
+<item><description>Konsultantske usluge</description><quantity>10</quantity><unitPrice>167.37</unitPrice></item><item><description>Dizajn usluge</description><quantity>18</quantity><unitPrice>86.47</unitPrice></item><item><description>Hosting</description><quantity>16</quantity><unitPrice>129.96</unitPrice></item>
+</items>
+</invoice>

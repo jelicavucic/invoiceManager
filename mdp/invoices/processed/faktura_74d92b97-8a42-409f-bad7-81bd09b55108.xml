@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-74d92b97-8a42-409f-bad7-81bd09b55108</id>
+<client>
+<name>Eco d.o.o.</name>
+<jib>4400555550003</jib>
+<email>ecoATexample.com</email>
+</client>
+<date>2025-10-04</date>
+<currency>BAM</currency>
+<items>
+<item><description>Odrzavanje sistema</description><quantity>17</quantity><unitPrice>120.47</unitPrice></item><item><description>Web development</description><quantity>14</quantity><unitPrice>108.96</unitPrice></item><item><description>Dizajn usluge</description><quantity>10</quantity><unitPrice>137.28</unitPrice></item>
+</items>
+</invoice>

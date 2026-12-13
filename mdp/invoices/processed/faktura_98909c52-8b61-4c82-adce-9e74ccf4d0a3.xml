@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-98909c52-8b61-4c82-adce-9e74ccf4d0a3</id>
+<client>
+<name>Digital Solutions</name>
+<jib>44AA123450099</jib>
+<email>fakture@digitalsolutions.com</email>
+</client>
+<date>2026-08-27</date>
+<currency>CHF</currency>
+<items>
+<item><description>Dizajn usluge</description><quantity>3</quantity><unitPrice>178.14</unitPrice></item>
+</items>
+</invoice>

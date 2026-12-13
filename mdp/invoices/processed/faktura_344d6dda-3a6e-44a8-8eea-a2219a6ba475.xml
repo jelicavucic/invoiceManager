@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-344d6dda-3a6e-44a8-8eea-a2219a6ba475</id>
+<client>
+<name>Nova Gradnja a.d.</name>
+<jib>440011122</jib>
+<email>novagradnjaadATexample.com</email>
+</client>
+<date>2026-08-25</date>
+<currency>CHF</currency>
+<items>
+<item><description>Dizajn usluge</description><quantity>-19</quantity><unitPrice>172.03</unitPrice></item><item><description>Dizajn usluge</description><quantity>6</quantity><unitPrice>136.96</unitPrice></item>
+</items>
+</invoice>

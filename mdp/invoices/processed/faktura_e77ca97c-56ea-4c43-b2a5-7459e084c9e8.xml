@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-e77ca97c-56ea-4c43-b2a5-7459e084c9e8</id>
+<client>
+<name>Eco d.o.o.</name>
+<jib>4400555550003</jib>
+<email>fakture@eco.com</email>
+</client>
+<date>2026-09-08</date>
+<currency>BAM</currency>
+<items>
+<item><description>Transport</description><quantity>15</quantity><unitPrice>136.9</unitPrice></item><item><description>Transport</description><quantity>15</quantity><unitPrice>74.93</unitPrice></item><item><description>Hosting</description><quantity>8</quantity><unitPrice>115.9</unitPrice></item>
+</items>
+</invoice>

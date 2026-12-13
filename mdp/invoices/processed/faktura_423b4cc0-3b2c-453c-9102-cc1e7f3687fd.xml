@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-423b4cc0-3b2c-453c-9102-cc1e7f3687fd</id>
+<client>
+<name>Express Dostava</name>
+<jib>4400222220004</jib>
+<email>fakture@expressdostava.com</email>
+</client>
+<date>2025-05-25</date>
+<currency>USD</currency>
+<items>
+<item><description>Transport</description><quantity>19</quantity><unitPrice>204.12</unitPrice></item><item><description>Odrzavanje sistema</description><quantity>19</quantity><unitPrice>157.6</unitPrice></item><item><description>Licenca softvera</description><quantity>20</quantity><unitPrice>161.34</unitPrice></item>
+</items>
+</invoice>

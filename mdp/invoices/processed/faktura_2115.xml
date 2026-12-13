@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-2115</id>
+<client>
+<name>Digital Solutions</name>
+<jib>44AA123450099</jib>
+<email>fakture@digitalsolutions.com</email>
+</client>
+<date>2026-07-25</date>
+<currency>CHF</currency>
+<items>
+<item><description>Hosting</description><quantity>13</quantity><unitPrice>203.97</unitPrice></item><item><description>Racunovodstvene usluge</description><quantity>-11</quantity><unitPrice>147.26</unitPrice></item>
+</items>
+</invoice>

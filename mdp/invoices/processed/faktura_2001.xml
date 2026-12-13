@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-2001</id>
+<client>
+<name>Eco d.o.o.</name>
+<jib>4400555550003</jib>
+<email>ecoATexample.com</email>
+</client>
+<date>2026-02-27</date>
+<currency>CHF</currency>
+<items>
+<item><description>Web development</description><quantity>20</quantity><unitPrice>123.82</unitPrice></item><item><description>Racunovodstvene usluge</description><quantity>5</quantity><unitPrice>110.74</unitPrice></item>
+</items>
+</invoice>

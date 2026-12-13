@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-b827357c-0dde-4bd1-a2f9-8a3cc6ecb419</id>
+<client>
+<name>Agro Impex</name>
+<jib>4400777770007</jib>
+<email>fakture@agroimpex.com</email>
+</client>
+<date>2026-04-17</date>
+<currency>USD</currency>
+<items>
+<item><description>Transport</description><quantity>18</quantity><unitPrice>149.36</unitPrice></item><item><description>Racunovodstvene usluge</description><quantity>15</quantity><unitPrice>120.04</unitPrice></item>
+</items>
+</invoice>

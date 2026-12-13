@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-aa724bff-9c61-41fc-b6d1-62e8c3b35a73</id>
+<client>
+<name>Digital Solutions</name>
+<jib>44AA123450099</jib>
+<email>fakture@digitalsolutions.com</email>
+</client>
+<date>2026-07-20</date>
+<currency>USD</currency>
+<items>
+<item><description>Transport</description><quantity>17</quantity><unitPrice>125.34</unitPrice></item><item><description>Dizajn usluge</description><quantity>-8</quantity><unitPrice>65.31</unitPrice></item><item><description>Racunovodstvene usluge</description><quantity>2</quantity><unitPrice>97.63</unitPrice></item>
+</items>
+</invoice>

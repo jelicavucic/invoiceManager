@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-460981a0-5f2a-4859-adf6-2564ec6d4fe9</id>
+<client>
+<name>Digital Solutions</name>
+<jib>44AA123450099</jib>
+<email>fakture@digitalsolutions.com</email>
+</client>
+<date>2025-09-23</date>
+<currency>GBP</currency>
+<items>
+<item><description>Odrzavanje sistema</description><quantity>6</quantity><unitPrice>202.99</unitPrice></item><item><description>Hosting</description><quantity>18</quantity><unitPrice>50.06</unitPrice></item>
+</items>
+</invoice>

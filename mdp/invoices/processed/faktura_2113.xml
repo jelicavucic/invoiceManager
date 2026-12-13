@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-2113</id>
+<client>
+<name>Express Dostava</name>
+<jib>4400222220004</jib>
+<email>fakture@expressdostava.com</email>
+</client>
+<date>2025-03-04</date>
+<currency>EUR</currency>
+<items>
+<item><description>Licenca softvera</description><quantity>5</quantity><unitPrice>175.78</unitPrice></item>
+</items>
+</invoice>

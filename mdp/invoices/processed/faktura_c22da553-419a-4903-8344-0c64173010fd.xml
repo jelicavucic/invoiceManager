@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-c22da553-419a-4903-8344-0c64173010fd</id>
+<client>
+<name>Agro Impex</name>
+<jib>4400777770007</jib>
+<email>fakture@agroimpex.com</email>
+</client>
+<date>2026-07-31</date>
+<currency>EUR</currency>
+<items>
+<item><description>Licenca softvera</description><quantity>12</quantity><unitPrice>64.13</unitPrice></item><item><description>Transport</description><quantity>-1</quantity><unitPrice>108.83</unitPrice></item>
+</items>
+</invoice>

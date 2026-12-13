@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-78c9b80b-f62c-44c5-9913-f06299a2a9c9</id>
+<client>
+<name>Digital Solutions</name>
+<jib>44AA123450099</jib>
+<email>fakture@digitalsolutions.com</email>
+</client>
+<date>2026-04-23</date>
+<currency>GBP</currency>
+<items>
+<item><description>Hosting</description><quantity>3</quantity><unitPrice>159.63</unitPrice></item>
+</items>
+</invoice>

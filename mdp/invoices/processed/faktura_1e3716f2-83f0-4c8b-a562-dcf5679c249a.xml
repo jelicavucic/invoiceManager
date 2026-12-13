@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-1e3716f2-83f0-4c8b-a562-dcf5679c249a</id>
+<client>
+<name>Tehnologix d.o.o.</name>
+<jib>4400123450001</jib>
+<email>fakture@tehnologix.com</email>
+</client>
+<date>2026-08-18</date>
+<currency>GBP</currency>
+<items>
+<item><description>Odrzavanje sistema</description><quantity>1</quantity><unitPrice>90.29</unitPrice></item>
+</items>
+</invoice>

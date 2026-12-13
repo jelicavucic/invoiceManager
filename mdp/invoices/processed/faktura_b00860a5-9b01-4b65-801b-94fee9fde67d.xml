@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-b00860a5-9b01-4b65-801b-94fee9fde67d</id>
+<client>
+<name>ETF Banja Luka</name>
+<jib>1234567891012</jib>
+<email>fakture@etfbanjaluka.com</email>
+</client>
+<date>2026-08-01</date>
+<currency>BAM</currency>
+<items>
+<item><description>Licenca softvera</description><quantity>15</quantity><unitPrice>106.99</unitPrice></item><item><description>Hosting</description><quantity>20</quantity><unitPrice>37.18</unitPrice></item>
+</items>
+</invoice>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-ab4bc085-4a5c-4072-8514-f83f8bb8bdbd</id>
+<client>
+<name>Express Dostava</name>
+<jib>4400222220004</jib>
+<email>fakture@expressdostava.com</email>
+</client>
+<date>2025-06-19</date>
+<currency>CHF</currency>
+<items>
+<item><description>Transport</description><quantity>11</quantity><unitPrice>202.01</unitPrice></item>
+</items>
+</invoice>

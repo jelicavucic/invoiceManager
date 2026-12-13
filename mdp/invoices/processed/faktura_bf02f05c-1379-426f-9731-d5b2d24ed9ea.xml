@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-bf02f05c-1379-426f-9731-d5b2d24ed9ea</id>
+<client>
+<name>Digital Solutions</name>
+<jib>44AA123450099</jib>
+<email>fakture@digitalsolutions.com</email>
+</client>
+<date>2026-07-08</date>
+<currency>CHF</currency>
+<items>
+<item><description>Licenca softvera</description><quantity>11</quantity><unitPrice>103.82</unitPrice></item><item><description>Odrzavanje sistema</description><quantity>-17</quantity><unitPrice>190.25</unitPrice></item><item><description>Transport</description><quantity>17</quantity><unitPrice>145.28</unitPrice></item>
+</items>
+</invoice>

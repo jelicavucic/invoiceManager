@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-bad9956c-1c3f-41c9-8d6b-30e062ebeae9</id>
+<client>
+<name>Digital Solutions</name>
+<jib>44AA123450099</jib>
+<email>fakture@digitalsolutions.com</email>
+</client>
+<date>2026-06-19</date>
+<currency>CHF</currency>
+<items>
+<item><description>Dizajn usluge</description><quantity>18</quantity><unitPrice>56.25</unitPrice></item><item><description>Odrzavanje sistema</description><quantity>7</quantity><unitPrice>79.83</unitPrice></item>
+</items>
+</invoice>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-2100</id>
+<client>
+<name>Agro Impex</name>
+<jib>4400777770007</jib>
+<email>agroimpexATexample.com</email>
+</client>
+<date>2025-11-08</date>
+<currency>BAM</currency>
+<items>
+<item><description>Konsultantske usluge</description><quantity>-8</quantity><unitPrice>68.43</unitPrice></item>
+</items>
+</invoice>

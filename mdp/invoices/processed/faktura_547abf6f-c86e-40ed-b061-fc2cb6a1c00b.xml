@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-547abf6f-c86e-40ed-b061-fc2cb6a1c00b</id>
+<client>
+<name>ETF Banja Luka</name>
+<jib>1234567891012</jib>
+<email>fakture@etfbanjaluka.com</email>
+</client>
+<date>2026-04-20</date>
+<currency>USD</currency>
+<items>
+<item><description>Transport</description><quantity>17</quantity><unitPrice>93.69</unitPrice></item><item><description>Transport</description><quantity>14</quantity><unitPrice>130.97</unitPrice></item>
+</items>
+</invoice>

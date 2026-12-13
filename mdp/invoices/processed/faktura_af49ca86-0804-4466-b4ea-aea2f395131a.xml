@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-af49ca86-0804-4466-b4ea-aea2f395131a</id>
+<client>
+<name>Nova Gradnja a.d.</name>
+<jib>440011122</jib>
+<email>fakture@novagradnjaad.com</email>
+</client>
+<date>2026-03-27</date>
+<currency>EUR</currency>
+<items>
+<item><description>Racunovodstvene usluge</description><quantity>3</quantity><unitPrice>178.71</unitPrice></item><item><description>Licenca softvera</description><quantity>13</quantity><unitPrice>117.69</unitPrice></item><item><description>Odrzavanje sistema</description><quantity>17</quantity><unitPrice>179.91</unitPrice></item>
+</items>
+</invoice>

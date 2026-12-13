@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-b226c8b0-0fd8-4fef-a76a-d86e9712c765</id>
+<client>
+<name>Balkan Trade</name>
+<jib>4400987650002</jib>
+<email>fakture@balkantrade.com</email>
+</client>
+<date>2026-01-31</date>
+<currency>USD</currency>
+<items>
+<item><description>Konsultantske usluge</description><quantity>2</quantity><unitPrice>95.13</unitPrice></item>
+</items>
+</invoice>

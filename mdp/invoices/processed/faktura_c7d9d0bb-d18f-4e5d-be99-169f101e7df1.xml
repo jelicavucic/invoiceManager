@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-c7d9d0bb-d18f-4e5d-be99-169f101e7df1</id>
+<client>
+<name>Eco d.o.o.</name>
+<jib>4400555550003</jib>
+<email>fakture@eco.com</email>
+</client>
+<date>2026-04-30</date>
+<currency>BAM</currency>
+<items>
+<item><description>Transport</description><quantity>16</quantity><unitPrice>8.36</unitPrice></item><item><description>Racunovodstvene usluge</description><quantity>14</quantity><unitPrice>179.93</unitPrice></item>
+</items>
+</invoice>

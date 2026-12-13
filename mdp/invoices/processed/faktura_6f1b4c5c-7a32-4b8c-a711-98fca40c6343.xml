@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-6f1b4c5c-7a32-4b8c-a711-98fca40c6343</id>
+<client>
+<name>Digital Solutions</name>
+<jib>44AA123450099</jib>
+<email>fakture@digitalsolutions.com</email>
+</client>
+<date>2026-08-16</date>
+<currency>GBP</currency>
+<items>
+<item><description>Web development</description><quantity>14</quantity><unitPrice>103.57</unitPrice></item><item><description>Licenca softvera</description><quantity>8</quantity><unitPrice>108.96</unitPrice></item><item><description>Konsultantske usluge</description><quantity>2</quantity><unitPrice>34.54</unitPrice></item>
+</items>
+</invoice>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-fe7163d3-a2ce-4e85-8068-f8027f6f2cb7</id>
+<client>
+<name>Nova Gradnja a.d.</name>
+<jib>440011122</jib>
+<email>fakture@novagradnjaad.com</email>
+</client>
+<date>2026-05-23</date>
+<currency>BAM</currency>
+<items>
+<item><description>Dizajn usluge</description><quantity>2</quantity><unitPrice>75.14</unitPrice></item><item><description>Konsultantske usluge</description><quantity>17</quantity><unitPrice>10.54</unitPrice></item>
+</items>
+</invoice>

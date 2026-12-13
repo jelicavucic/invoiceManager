@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-671acdb4-7c7a-43d4-8c4c-5d9233fe1e06</id>
+<client>
+<name>Agro Impex</name>
+<jib>4400777770007</jib>
+<email>fakture@agroimpex.com</email>
+</client>
+<date>2026-03-04</date>
+<currency>USD</currency>
+<items>
+<item><description>Odrzavanje sistema</description><quantity>1</quantity><unitPrice>70.48</unitPrice></item><item><description>Racunovodstvene usluge</description><quantity>3</quantity><unitPrice>175.11</unitPrice></item><item><description>Web development</description><quantity>2</quantity><unitPrice>28.42</unitPrice></item>
+</items>
+</invoice>

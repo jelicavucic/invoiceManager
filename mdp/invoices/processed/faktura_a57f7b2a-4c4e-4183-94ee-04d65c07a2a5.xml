@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-a57f7b2a-4c4e-4183-94ee-04d65c07a2a5</id>
+<client>
+<name>Agro Impex</name>
+<jib>4400777770007</jib>
+<email>fakture@agroimpex.com</email>
+</client>
+<date>2026-04-05</date>
+<currency>BAM</currency>
+<items>
+<item><description>Dizajn usluge</description><quantity>8</quantity><unitPrice>105.31</unitPrice></item><item><description>Transport</description><quantity>4</quantity><unitPrice>144.75</unitPrice></item><item><description>Web development</description><quantity>10</quantity><unitPrice>83.41</unitPrice></item>
+</items>
+</invoice>

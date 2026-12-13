@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-d1ddb4ff-0530-4204-836c-5cefc293b1a2</id>
+<client>
+<name>Balkan Trade</name>
+<jib>4400987650002</jib>
+<email>fakture@balkantrade.com</email>
+</client>
+<date>2025-05-22</date>
+<currency>USD</currency>
+<items>
+<item><description>Racunovodstvene usluge</description><quantity>18</quantity><unitPrice>34.59</unitPrice></item><item><description>Hosting</description><quantity>9</quantity><unitPrice>149.57</unitPrice></item><item><description>Racunovodstvene usluge</description><quantity>4</quantity><unitPrice>78.91</unitPrice></item>
+</items>
+</invoice>

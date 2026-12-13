@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-8c9a439e-d3c0-467f-a46c-ee0d2d3bd8cf</id>
+<client>
+<name>Balkan Trade</name>
+<jib>4400987650002</jib>
+<email>fakture@balkantrade.com</email>
+</client>
+<date>2026-08-07</date>
+<currency>EUR</currency>
+<items>
+<item><description>Web development</description><quantity>8</quantity><unitPrice>156.37</unitPrice></item><item><description>Transport</description><quantity>10</quantity><unitPrice>95.21</unitPrice></item><item><description>Licenca softvera</description><quantity>14</quantity><unitPrice>115.37</unitPrice></item>
+</items>
+</invoice>

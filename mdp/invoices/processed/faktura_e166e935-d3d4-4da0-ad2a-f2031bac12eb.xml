@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-e166e935-d3d4-4da0-ad2a-f2031bac12eb</id>
+<client>
+<name>Agro Impex</name>
+<jib>4400777770007</jib>
+<email>fakture@agroimpex.com</email>
+</client>
+<date>2026-04-21</date>
+<currency>GBP</currency>
+<items>
+<item><description>Licenca softvera</description><quantity>6</quantity><unitPrice>161.26</unitPrice></item><item><description>Web development</description><quantity>-20</quantity><unitPrice>33.46</unitPrice></item><item><description>Odrzavanje sistema</description><quantity>7</quantity><unitPrice>161.13</unitPrice></item>
+</items>
+</invoice>

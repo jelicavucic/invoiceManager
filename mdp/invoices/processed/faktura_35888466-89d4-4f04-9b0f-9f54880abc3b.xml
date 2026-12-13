@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-35888466-89d4-4f04-9b0f-9f54880abc3b</id>
+<client>
+<name>Tehnologix d.o.o.</name>
+<jib>4400123450001</jib>
+<email>fakture@tehnologix.com</email>
+</client>
+<date>2025-10-23</date>
+<currency>CHF</currency>
+<items>
+<item><description>Odrzavanje sistema</description><quantity>4</quantity><unitPrice>150.8</unitPrice></item><item><description>Konsultantske usluge</description><quantity>3</quantity><unitPrice>138.11</unitPrice></item>
+</items>
+</invoice>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-5c380e32-896b-45fe-b82f-7e0a0d40caba</id>
+<client>
+<name>Tehnologix d.o.o.</name>
+<jib>4400123450001</jib>
+<email>fakture@tehnologix.com</email>
+</client>
+<date>2026-04-11</date>
+<currency>BAM</currency>
+<items>
+<item><description>Transport</description><quantity>19</quantity><unitPrice>13.71</unitPrice></item><item><description>Konsultantske usluge</description><quantity>1</quantity><unitPrice>14.21</unitPrice></item><item><description>Licenca softvera</description><quantity>18</quantity><unitPrice>105.78</unitPrice></item>
+</items>
+</invoice>

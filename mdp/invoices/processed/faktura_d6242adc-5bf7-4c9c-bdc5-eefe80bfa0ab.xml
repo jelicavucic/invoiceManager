@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-d6242adc-5bf7-4c9c-bdc5-eefe80bfa0ab</id>
+<client>
+<name>Balkan Trade</name>
+<jib>4400987650002</jib>
+<email>fakture@balkantrade.com</email>
+</client>
+<date>2025-10-15</date>
+<currency>EUR</currency>
+<items>
+<item><description>Transport</description><quantity>2</quantity><unitPrice>30.11</unitPrice></item>
+</items>
+</invoice>

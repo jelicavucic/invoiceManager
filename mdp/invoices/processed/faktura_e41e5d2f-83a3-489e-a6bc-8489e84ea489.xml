@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-e41e5d2f-83a3-489e-a6bc-8489e84ea489</id>
+<client>
+<name>Express Dostava</name>
+<jib>4400222220004</jib>
+<email>fakture@expressdostava.com</email>
+</client>
+<date>2026-08-06</date>
+<currency>USD</currency>
+<items>
+<item><description>Hosting</description><quantity>18</quantity><unitPrice>108.19</unitPrice></item><item><description>Odrzavanje sistema</description><quantity>5</quantity><unitPrice>130.88</unitPrice></item><item><description>Racunovodstvene usluge</description><quantity>9</quantity><unitPrice>122.74</unitPrice></item>
+</items>
+</invoice>

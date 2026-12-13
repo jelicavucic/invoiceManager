@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-4d5d4dd8-110f-4bf3-a08f-9f9f2efe9460</id>
+<client>
+<name>Digital Solutions</name>
+<jib>44AA123450099</jib>
+<email>fakture@digitalsolutions.com</email>
+</client>
+<date>2026-09-24</date>
+<currency>CHF</currency>
+<items>
+<item><description>Transport</description><quantity>16</quantity><unitPrice>14.17</unitPrice></item><item><description>Web development</description><quantity>16</quantity><unitPrice>80.14</unitPrice></item><item><description>Dizajn usluge</description><quantity>14</quantity><unitPrice>112.26</unitPrice></item>
+</items>
+</invoice>

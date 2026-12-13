@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-4d433885-4c92-4d05-8625-974f3900315d</id>
+<client>
+<name>Agro Impex</name>
+<jib>4400777770007</jib>
+<email>agroimpexATexample.com</email>
+</client>
+<date>2025-10-17</date>
+<currency>GBP</currency>
+<items>
+<item><description>Licenca softvera</description><quantity>15</quantity><unitPrice>35.97</unitPrice></item><item><description>Transport</description><quantity>6</quantity><unitPrice>10.5</unitPrice></item>
+</items>
+</invoice>

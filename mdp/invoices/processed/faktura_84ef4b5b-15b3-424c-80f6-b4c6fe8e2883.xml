@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-84ef4b5b-15b3-424c-80f6-b4c6fe8e2883</id>
+<client>
+<name>Eco d.o.o.</name>
+<jib>4400555550003</jib>
+<email>fakture@eco.com</email>
+</client>
+<date>2026-05-19</date>
+<currency>EUR</currency>
+<items>
+<item><description>Hosting</description><quantity>11</quantity><unitPrice>123.44</unitPrice></item><item><description>Web development</description><quantity>3</quantity><unitPrice>55.39</unitPrice></item>
+</items>
+</invoice>

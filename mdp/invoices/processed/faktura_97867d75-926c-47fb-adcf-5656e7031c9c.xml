@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-97867d75-926c-47fb-adcf-5656e7031c9c</id>
+<client>
+<name>Tehnologix d.o.o.</name>
+<jib>4400123450001</jib>
+<email>tehnologixATexample.com</email>
+</client>
+<date>2026-09-07</date>
+<currency>EUR</currency>
+<items>
+<item><description>Transport</description><quantity>3</quantity><unitPrice>163.06</unitPrice></item><item><description>Konsultantske usluge</description><quantity>3</quantity><unitPrice>126.15</unitPrice></item><item><description>Hosting</description><quantity>7</quantity><unitPrice>7.59</unitPrice></item>
+</items>
+</invoice>

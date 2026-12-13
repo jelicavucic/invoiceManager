@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-bac2cf2c-14ed-4c1b-9855-14d36960645e</id>
+<client>
+<name>Tehnologix d.o.o.</name>
+<jib>4400123450001</jib>
+<email>fakture@tehnologix.com</email>
+</client>
+<date>2025-11-07</date>
+<currency>BAM</currency>
+<items>
+<item><description>Hosting</description><quantity>-20</quantity><unitPrice>87.15</unitPrice></item><item><description>Konsultantske usluge</description><quantity>8</quantity><unitPrice>36.04</unitPrice></item>
+</items>
+</invoice>

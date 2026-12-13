@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-3c3fcc5b-6041-4955-b587-7d74f161bece</id>
+<client>
+<name>Balkan Trade</name>
+<jib>4400987650002</jib>
+<email>fakture@balkantrade.com</email>
+</client>
+<date>2025-10-11</date>
+<currency>BAM</currency>
+<items>
+<item><description>Hosting</description><quantity>3</quantity><unitPrice>102.01</unitPrice></item><item><description>Racunovodstvene usluge</description><quantity>18</quantity><unitPrice>86.35</unitPrice></item><item><description>Racunovodstvene usluge</description><quantity>1</quantity><unitPrice>184.31</unitPrice></item>
+</items>
+</invoice>

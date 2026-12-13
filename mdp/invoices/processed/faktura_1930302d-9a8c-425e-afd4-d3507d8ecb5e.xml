@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-1930302d-9a8c-425e-afd4-d3507d8ecb5e</id>
+<client>
+<name>Tehnologix d.o.o.</name>
+<jib>4400123450001</jib>
+<email>fakture@tehnologix.com</email>
+</client>
+<date>2025-10-14</date>
+<currency>CHF</currency>
+<items>
+<item><description>Licenca softvera</description><quantity>16</quantity><unitPrice>5.95</unitPrice></item><item><description>Racunovodstvene usluge</description><quantity>15</quantity><unitPrice>163.47</unitPrice></item><item><description>Web development</description><quantity>13</quantity><unitPrice>170.1</unitPrice></item>
+</items>
+</invoice>

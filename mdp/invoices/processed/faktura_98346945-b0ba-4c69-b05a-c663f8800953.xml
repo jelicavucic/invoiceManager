@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-98346945-b0ba-4c69-b05a-c663f8800953</id>
+<client>
+<name>Digital Solutions</name>
+<jib>44AA123450099</jib>
+<email>fakture@digitalsolutions.com</email>
+</client>
+<date>2026-06-19</date>
+<currency>GBP</currency>
+<items>
+<item><description>Konsultantske usluge</description><quantity>1</quantity><unitPrice>101.13</unitPrice></item><item><description>Transport</description><quantity>4</quantity><unitPrice>54.5</unitPrice></item>
+</items>
+</invoice>

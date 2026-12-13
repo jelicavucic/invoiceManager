@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-54b29fc3-4b6a-482f-85d3-272a9ffe08ab</id>
+<client>
+<name>ETF Banja Luka</name>
+<jib>1234567891012</jib>
+<email>etfbanjalukaATexample.com</email>
+</client>
+<date>2026-03-30</date>
+<currency>EUR</currency>
+<items>
+<item><description>Odrzavanje sistema</description><quantity>5</quantity><unitPrice>97.64</unitPrice></item><item><description>Dizajn usluge</description><quantity>17</quantity><unitPrice>50.74</unitPrice></item>
+</items>
+</invoice>

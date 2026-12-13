@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-4ecf2854-782a-4725-ae99-ef773ffcaf9b</id>
+<client>
+<name>Agro Impex</name>
+<jib>4400777770007</jib>
+<email>fakture@agroimpex.com</email>
+</client>
+<date>2025-08-01</date>
+<currency>EUR</currency>
+<items>
+<item><description>Web development</description><quantity>-1</quantity><unitPrice>7.86</unitPrice></item><item><description>Dizajn usluge</description><quantity>19</quantity><unitPrice>64.12</unitPrice></item>
+</items>
+</invoice>

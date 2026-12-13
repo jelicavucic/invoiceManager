@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-9b50b24b-408d-4b62-ad85-54d4cefe92f2</id>
+<client>
+<name>Balkan Trade</name>
+<jib>4400987650002</jib>
+<email>fakture@balkantrade.com</email>
+</client>
+<date>2025-08-06</date>
+<currency>CHF</currency>
+<items>
+<item><description>Racunovodstvene usluge</description><quantity>3</quantity><unitPrice>203.3</unitPrice></item>
+</items>
+</invoice>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-58532889-4423-427c-9968-f421b283ae92</id>
+<client>
+<name>Express Dostava</name>
+<jib>4400222220004</jib>
+<email>fakture@expressdostava.com</email>
+</client>
+<date>2026-04-23</date>
+<currency>GBP</currency>
+<items>
+<item><description>Transport</description><quantity>2</quantity><unitPrice>76.94</unitPrice></item><item><description>Transport</description><quantity>20</quantity><unitPrice>145.16</unitPrice></item>
+</items>
+</invoice>

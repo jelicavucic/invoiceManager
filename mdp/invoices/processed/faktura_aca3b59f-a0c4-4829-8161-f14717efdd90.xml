@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-aca3b59f-a0c4-4829-8161-f14717efdd90</id>
+<client>
+<name>Eco d.o.o.</name>
+<jib>4400555550003</jib>
+<email>ecoATexample.com</email>
+</client>
+<date>2025-12-11</date>
+<currency>BAM</currency>
+<items>
+<item><description>Web development</description><quantity>1</quantity><unitPrice>75.23</unitPrice></item>
+</items>
+</invoice>

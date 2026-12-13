@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-d6e1d937-1e26-482e-98e4-df0e11980945</id>
+<client>
+<name>Nova Gradnja a.d.</name>
+<jib>440011122</jib>
+<email>novagradnjaadATexample.com</email>
+</client>
+<date>2026-03-04</date>
+<currency>EUR</currency>
+<items>
+<item><description>Web development</description><quantity>17</quantity><unitPrice>9.22</unitPrice></item>
+</items>
+</invoice>

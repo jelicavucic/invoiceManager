@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-2111</id>
+<client>
+<name>Nova Gradnja a.d.</name>
+<jib>440011122</jib>
+<email>fakture@novagradnjaad.com</email>
+</client>
+<date>2025-03-04</date>
+<currency>BAM</currency>
+<items>
+<item><description>Licenca softvera</description><quantity>8</quantity><unitPrice>73.35</unitPrice></item><item><description>Konsultantske usluge</description><quantity>1</quantity><unitPrice>73.63</unitPrice></item>
+</items>
+</invoice>

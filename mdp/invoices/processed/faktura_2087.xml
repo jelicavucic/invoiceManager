@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-2087</id>
+<client>
+<name>Eco d.o.o.</name>
+<jib>4400555550003</jib>
+<email>fakture@eco.com</email>
+</client>
+<date>2026-04-26</date>
+<currency>GBP</currency>
+<items>
+<item><description>Racunovodstvene usluge</description><quantity>18</quantity><unitPrice>156.97</unitPrice></item><item><description>Web development</description><quantity>6</quantity><unitPrice>113.54</unitPrice></item><item><description>Racunovodstvene usluge</description><quantity>5</quantity><unitPrice>182.01</unitPrice></item>
+</items>
+</invoice>

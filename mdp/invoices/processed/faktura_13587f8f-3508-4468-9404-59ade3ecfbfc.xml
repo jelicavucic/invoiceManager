@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-13587f8f-3508-4468-9404-59ade3ecfbfc</id>
+<client>
+<name>Eco d.o.o.</name>
+<jib>4400555550003</jib>
+<email>fakture@eco.com</email>
+</client>
+<date>2025-05-13</date>
+<currency>BAM</currency>
+<items>
+<item><description>Transport</description><quantity>13</quantity><unitPrice>103.92</unitPrice></item><item><description>Licenca softvera</description><quantity>10</quantity><unitPrice>47.89</unitPrice></item>
+</items>
+</invoice>

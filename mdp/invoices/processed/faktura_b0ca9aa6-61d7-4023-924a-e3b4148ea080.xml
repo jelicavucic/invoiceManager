@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-b0ca9aa6-61d7-4023-924a-e3b4148ea080</id>
+<client>
+<name>Agro Impex</name>
+<jib>4400777770007</jib>
+<email>fakture@agroimpex.com</email>
+</client>
+<date>2026-09-01</date>
+<currency>EUR</currency>
+<items>
+<item><description>Hosting</description><quantity>9</quantity><unitPrice>38.01</unitPrice></item>
+</items>
+</invoice>

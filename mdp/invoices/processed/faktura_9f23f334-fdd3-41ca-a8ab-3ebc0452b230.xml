@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-9f23f334-fdd3-41ca-a8ab-3ebc0452b230</id>
+<client>
+<name>Digital Solutions</name>
+<jib>44AA123450099</jib>
+<email>fakture@digitalsolutions.com</email>
+</client>
+<date>2025-09-23</date>
+<currency>EUR</currency>
+<items>
+<item><description>Web development</description><quantity>20</quantity><unitPrice>187.34</unitPrice></item><item><description>Racunovodstvene usluge</description><quantity>7</quantity><unitPrice>58.74</unitPrice></item><item><description>Odrzavanje sistema</description><quantity>18</quantity><unitPrice>19.26</unitPrice></item>
+</items>
+</invoice>

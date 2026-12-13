@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-2106</id>
+<client>
+<name>Digital Solutions</name>
+<jib>44AA123450099</jib>
+<email>fakture@digitalsolutions.com</email>
+</client>
+<date>2025-07-17</date>
+<currency>EUR</currency>
+<items>
+<item><description>Dizajn usluge</description><quantity>13</quantity><unitPrice>143.51</unitPrice></item>
+</items>
+</invoice>

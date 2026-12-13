@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-2006</id>
+<client>
+<name>Balkan Trade</name>
+<jib>4400987650002</jib>
+<email>fakture@balkantrade.com</email>
+</client>
+<date>2026-05-13</date>
+<currency>USD</currency>
+<items>
+<item><description>Dizajn usluge</description><quantity>9</quantity><unitPrice>154.02</unitPrice></item><item><description>Konsultantske usluge</description><quantity>19</quantity><unitPrice>118.68</unitPrice></item><item><description>Licenca softvera</description><quantity>8</quantity><unitPrice>79.63</unitPrice></item>
+</items>
+</invoice>

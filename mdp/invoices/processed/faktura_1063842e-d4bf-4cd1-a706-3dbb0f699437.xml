@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-1063842e-d4bf-4cd1-a706-3dbb0f699437</id>
+<client>
+<name>Express Dostava</name>
+<jib>4400222220004</jib>
+<email>fakture@expressdostava.com</email>
+</client>
+<date>2025-07-09</date>
+<currency>USD</currency>
+<items>
+<item><description>Racunovodstvene usluge</description><quantity>14</quantity><unitPrice>187.17</unitPrice></item><item><description>Racunovodstvene usluge</description><quantity>13</quantity><unitPrice>40.5</unitPrice></item>
+</items>
+</invoice>

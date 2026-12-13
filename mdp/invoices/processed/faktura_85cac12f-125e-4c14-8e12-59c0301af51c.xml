@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-85cac12f-125e-4c14-8e12-59c0301af51c</id>
+<client>
+<name>Express Dostava</name>
+<jib>4400222220004</jib>
+<email>fakture@expressdostava.com</email>
+</client>
+<date>2025-12-16</date>
+<currency>CHF</currency>
+<items>
+<item><description>Licenca softvera</description><quantity>12</quantity><unitPrice>115.04</unitPrice></item><item><description>Transport</description><quantity>19</quantity><unitPrice>13.99</unitPrice></item>
+</items>
+</invoice>

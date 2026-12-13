@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-164da28c-f6eb-4f60-b64f-a0151c34a230</id>
+<client>
+<name>Digital Solutions</name>
+<jib>44AA123450099</jib>
+<email>fakture@digitalsolutions.com</email>
+</client>
+<date>2026-08-30</date>
+<currency>EUR</currency>
+<items>
+<item><description>Transport</description><quantity>16</quantity><unitPrice>141.32</unitPrice></item>
+</items>
+</invoice>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-876e1040-3544-4a31-85ed-33c601efd8cb</id>
+<client>
+<name>Nova Gradnja a.d.</name>
+<jib>440011122</jib>
+<email>fakture@novagradnjaad.com</email>
+</client>
+<date>2026-01-08</date>
+<currency>EUR</currency>
+<items>
+<item><description>Web development</description><quantity>16</quantity><unitPrice>183.05</unitPrice></item>
+</items>
+</invoice>

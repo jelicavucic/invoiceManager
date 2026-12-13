@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-27e3e9b5-d271-409e-94af-603dd8292127</id>
+<client>
+<name>Nova Gradnja a.d.</name>
+<jib>440011122</jib>
+<email>fakture@novagradnjaad.com</email>
+</client>
+<date>2026-06-12</date>
+<currency>GBP</currency>
+<items>
+<item><description>Licenca softvera</description><quantity>8</quantity><unitPrice>148.63</unitPrice></item><item><description>Web development</description><quantity>17</quantity><unitPrice>95.87</unitPrice></item><item><description>Transport</description><quantity>20</quantity><unitPrice>130.56</unitPrice></item>
+</items>
+</invoice>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-07e1c3c7-183b-4660-8c0a-ea003023f5ec</id>
+<client>
+<name>Nova Gradnja a.d.</name>
+<jib>440011122</jib>
+<email>fakture@novagradnjaad.com</email>
+</client>
+<date>2025-09-26</date>
+<currency>BAM</currency>
+<items>
+<item><description>Dizajn usluge</description><quantity>12</quantity><unitPrice>64.82</unitPrice></item><item><description>Odrzavanje sistema</description><quantity>4</quantity><unitPrice>15.04</unitPrice></item><item><description>Konsultantske usluge</description><quantity>13</quantity><unitPrice>47.35</unitPrice></item>
+</items>
+</invoice>

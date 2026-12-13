@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-1e832ae5-5da0-477c-86aa-ce072fd84564</id>
+<client>
+<name>Express Dostava</name>
+<jib>4400222220004</jib>
+<email>expressdostavaATexample.com</email>
+</client>
+<date>2026-03-14</date>
+<currency>USD</currency>
+<items>
+<item><description>Licenca softvera</description><quantity>18</quantity><unitPrice>174.79</unitPrice></item><item><description>Web development</description><quantity>15</quantity><unitPrice>38.59</unitPrice></item><item><description>Racunovodstvene usluge</description><quantity>13</quantity><unitPrice>50.49</unitPrice></item>
+</items>
+</invoice>

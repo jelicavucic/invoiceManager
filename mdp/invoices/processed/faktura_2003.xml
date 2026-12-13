@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-2003</id>
+<client>
+<name>Express Dostava</name>
+<jib>4400222220004</jib>
+<email>fakture@expressdostava.com</email>
+</client>
+<date>2026-03-23</date>
+<currency>BAM</currency>
+<items>
+<item><description>Odrzavanje sistema</description><quantity>6</quantity><unitPrice>16.02</unitPrice></item><item><description>Web development</description><quantity>4</quantity><unitPrice>171.77</unitPrice></item>
+</items>
+</invoice>

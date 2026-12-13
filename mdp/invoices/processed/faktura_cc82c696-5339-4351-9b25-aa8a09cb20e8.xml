@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-cc82c696-5339-4351-9b25-aa8a09cb20e8</id>
+<client>
+<name>Eco d.o.o.</name>
+<jib>4400555550003</jib>
+<email>fakture@eco.com</email>
+</client>
+<date>2026-04-02</date>
+<currency>BAM</currency>
+<items>
+<item><description>Racunovodstvene usluge</description><quantity>18</quantity><unitPrice>84.08</unitPrice></item><item><description>Licenca softvera</description><quantity>19</quantity><unitPrice>122.13</unitPrice></item><item><description>Licenca softvera</description><quantity>13</quantity><unitPrice>99.36</unitPrice></item>
+</items>
+</invoice>

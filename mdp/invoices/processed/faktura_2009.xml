@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-2009</id>
+<client>
+<name>Digital Solutions</name>
+<jib>44AA123450099</jib>
+<email>fakture@digitalsolutions.com</email>
+</client>
+<date>2026-06-01</date>
+<currency>USD</currency>
+<items>
+<item><description>Odrzavanje sistema</description><quantity>13</quantity><unitPrice>11.51</unitPrice></item><item><description>Konsultantske usluge</description><quantity>11</quantity><unitPrice>204.37</unitPrice></item><item><description>Web development</description><quantity>11</quantity><unitPrice>94.87</unitPrice></item>
+</items>
+</invoice>

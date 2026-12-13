@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-e695ccf3-8446-4c7a-9ba4-3f7ce2ea5797</id>
+<client>
+<name>Eco d.o.o.</name>
+<jib>4400555550003</jib>
+<email>fakture@eco.com</email>
+</client>
+<date>2026-09-13</date>
+<currency>USD</currency>
+<items>
+<item><description>Odrzavanje sistema</description><quantity>11</quantity><unitPrice>198.25</unitPrice></item><item><description>Dizajn usluge</description><quantity>16</quantity><unitPrice>79.08</unitPrice></item>
+</items>
+</invoice>

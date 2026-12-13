@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-78a7fb6b-470a-40e4-aa47-370cf74af20e</id>
+<client>
+<name>Agro Impex</name>
+<jib>4400777770007</jib>
+<email>fakture@agroimpex.com</email>
+</client>
+<date>2026-06-01</date>
+<currency>GBP</currency>
+<items>
+<item><description>Dizajn usluge</description><quantity>6</quantity><unitPrice>127.27</unitPrice></item><item><description>Dizajn usluge</description><quantity>2</quantity><unitPrice>96.54</unitPrice></item>
+</items>
+</invoice>

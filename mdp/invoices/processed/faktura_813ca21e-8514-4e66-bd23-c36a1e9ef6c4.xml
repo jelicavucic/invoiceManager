@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-813ca21e-8514-4e66-bd23-c36a1e9ef6c4</id>
+<client>
+<name>Balkan Trade</name>
+<jib>4400987650002</jib>
+<email>fakture@balkantrade.com</email>
+</client>
+<date>2026-01-11</date>
+<currency>GBP</currency>
+<items>
+<item><description>Transport</description><quantity>3</quantity><unitPrice>66.31</unitPrice></item><item><description>Odrzavanje sistema</description><quantity>3</quantity><unitPrice>72.29</unitPrice></item><item><description>Racunovodstvene usluge</description><quantity>4</quantity><unitPrice>138.76</unitPrice></item>
+</items>
+</invoice>

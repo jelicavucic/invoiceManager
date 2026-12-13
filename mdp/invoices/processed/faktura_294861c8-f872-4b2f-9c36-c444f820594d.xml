@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-294861c8-f872-4b2f-9c36-c444f820594d</id>
+<client>
+<name>Nova Gradnja a.d.</name>
+<jib>440011122</jib>
+<email>fakture@novagradnjaad.com</email>
+</client>
+<date>2026-10-02</date>
+<currency>EUR</currency>
+<items>
+<item><description>Transport</description><quantity>1</quantity><unitPrice>29.49</unitPrice></item>
+</items>
+</invoice>

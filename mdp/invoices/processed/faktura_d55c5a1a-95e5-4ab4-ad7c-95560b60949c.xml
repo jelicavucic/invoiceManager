@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-d55c5a1a-95e5-4ab4-ad7c-95560b60949c</id>
+<client>
+<name>ETF Banja Luka</name>
+<jib>1234567891012</jib>
+<email>fakture@etfbanjaluka.com</email>
+</client>
+<date>2025-11-08</date>
+<currency>GBP</currency>
+<items>
+<item><description>Odrzavanje sistema</description><quantity>14</quantity><unitPrice>103.72</unitPrice></item><item><description>Dizajn usluge</description><quantity>8</quantity><unitPrice>167.64</unitPrice></item>
+</items>
+</invoice>

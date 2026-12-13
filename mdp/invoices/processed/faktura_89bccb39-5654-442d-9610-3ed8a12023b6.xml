@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-89bccb39-5654-442d-9610-3ed8a12023b6</id>
+<client>
+<name>Eco d.o.o.</name>
+<jib>4400555550003</jib>
+<email>fakture@eco.com</email>
+</client>
+<date>2025-12-31</date>
+<currency>EUR</currency>
+<items>
+<item><description>Odrzavanje sistema</description><quantity>18</quantity><unitPrice>193.21</unitPrice></item><item><description>Licenca softvera</description><quantity>11</quantity><unitPrice>89.92</unitPrice></item><item><description>Dizajn usluge</description><quantity>13</quantity><unitPrice>15.46</unitPrice></item>
+</items>
+</invoice>

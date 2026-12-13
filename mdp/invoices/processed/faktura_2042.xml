@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-2042</id>
+<client>
+<name>Eco d.o.o.</name>
+<jib>4400555550003</jib>
+<email>fakture@eco.com</email>
+</client>
+<date>2025-11-05</date>
+<currency>GBP</currency>
+<items>
+<item><description>Transport</description><quantity>7</quantity><unitPrice>128.04</unitPrice></item><item><description>Transport</description><quantity>18</quantity><unitPrice>67.98</unitPrice></item>
+</items>
+</invoice>

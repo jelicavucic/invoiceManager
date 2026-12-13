@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-2047</id>
+<client>
+<name>Agro Impex</name>
+<jib>4400777770007</jib>
+<email>fakture@agroimpex.com</email>
+</client>
+<date>2025-10-02</date>
+<currency>USD</currency>
+<items>
+<item><description>Konsultantske usluge</description><quantity>7</quantity><unitPrice>39.24</unitPrice></item>
+</items>
+</invoice>

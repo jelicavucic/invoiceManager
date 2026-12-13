@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-e17e62cf-9bf9-4a50-a393-6290fc89340c</id>
+<client>
+<name>Digital Solutions</name>
+<jib>44AA123450099</jib>
+<email>fakture@digitalsolutions.com</email>
+</client>
+<date>2025-10-29</date>
+<currency>USD</currency>
+<items>
+<item><description>Konsultantske usluge</description><quantity>8</quantity><unitPrice>11.28</unitPrice></item><item><description>Konsultantske usluge</description><quantity>13</quantity><unitPrice>47.1</unitPrice></item>
+</items>
+</invoice>

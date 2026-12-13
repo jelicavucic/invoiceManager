@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-6478d4bc-82ab-48db-b69a-71d3c8ba9882</id>
+<client>
+<name>Agro Impex</name>
+<jib>4400777770007</jib>
+<email>fakture@agroimpex.com</email>
+</client>
+<date>2025-07-02</date>
+<currency>BAM</currency>
+<items>
+<item><description>Transport</description><quantity>14</quantity><unitPrice>129.22</unitPrice></item>
+</items>
+</invoice>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-407e559b-000c-4fda-8863-20b9bda3b49d</id>
+<client>
+<name>Tehnologix d.o.o.</name>
+<jib>4400123450001</jib>
+<email>fakture@tehnologix.com</email>
+</client>
+<date>2026-04-29</date>
+<currency>BAM</currency>
+<items>
+<item><description>Odrzavanje sistema</description><quantity>18</quantity><unitPrice>127.04</unitPrice></item><item><description>Licenca softvera</description><quantity>5</quantity><unitPrice>23.4</unitPrice></item><item><description>Transport</description><quantity>7</quantity><unitPrice>145.46</unitPrice></item>
+</items>
+</invoice>

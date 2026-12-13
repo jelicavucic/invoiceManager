@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-1494dc4b-8c08-4c48-b28f-a2079ed443d4</id>
+<client>
+<name>Express Dostava</name>
+<jib>4400222220004</jib>
+<email>fakture@expressdostava.com</email>
+</client>
+<date>2025-11-14</date>
+<currency>GBP</currency>
+<items>
+<item><description>Racunovodstvene usluge</description><quantity>6</quantity><unitPrice>61.19</unitPrice></item><item><description>Konsultantske usluge</description><quantity>6</quantity><unitPrice>70.32</unitPrice></item><item><description>Licenca softvera</description><quantity>20</quantity><unitPrice>86.26</unitPrice></item>
+</items>
+</invoice>

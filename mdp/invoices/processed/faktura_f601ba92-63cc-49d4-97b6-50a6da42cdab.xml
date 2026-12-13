@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-f601ba92-63cc-49d4-97b6-50a6da42cdab</id>
+<client>
+<name>Nova Gradnja a.d.</name>
+<jib>440011122</jib>
+<email>fakture@novagradnjaad.com</email>
+</client>
+<date>2026-04-06</date>
+<currency>BAM</currency>
+<items>
+<item><description>Hosting</description><quantity>12</quantity><unitPrice>122.88</unitPrice></item>
+</items>
+</invoice>

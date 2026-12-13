@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-6d0de6ec-6e54-4c67-a435-8db8bcfd9743</id>
+<client>
+<name>Express Dostava</name>
+<jib>4400222220004</jib>
+<email>fakture@expressdostava.com</email>
+</client>
+<date>2026-10-11</date>
+<currency>GBP</currency>
+<items>
+<item><description>Licenca softvera</description><quantity>1</quantity><unitPrice>63.43</unitPrice></item><item><description>Odrzavanje sistema</description><quantity>5</quantity><unitPrice>48.27</unitPrice></item>
+</items>
+</invoice>

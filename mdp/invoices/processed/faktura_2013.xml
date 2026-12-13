@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-2013</id>
+<client>
+<name>Express Dostava</name>
+<jib>4400222220004</jib>
+<email>fakture@expressdostava.com</email>
+</client>
+<date>2025-09-14</date>
+<currency>BAM</currency>
+<items>
+<item><description>Web development</description><quantity>10</quantity><unitPrice>71.39</unitPrice></item><item><description>Web development</description><quantity>20</quantity><unitPrice>20.06</unitPrice></item><item><description>Dizajn usluge</description><quantity>20</quantity><unitPrice>37.93</unitPrice></item>
+</items>
+</invoice>

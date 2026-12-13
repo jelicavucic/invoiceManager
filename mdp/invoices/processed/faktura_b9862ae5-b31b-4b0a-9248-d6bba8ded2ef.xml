@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-b9862ae5-b31b-4b0a-9248-d6bba8ded2ef</id>
+<client>
+<name>Tehnologix d.o.o.</name>
+<jib>4400123450001</jib>
+<email>fakture@tehnologix.com</email>
+</client>
+<date>2025-10-31</date>
+<currency>CHF</currency>
+<items>
+<item><description>Transport</description><quantity>8</quantity><unitPrice>118.23</unitPrice></item><item><description>Racunovodstvene usluge</description><quantity>12</quantity><unitPrice>49.37</unitPrice></item>
+</items>
+</invoice>

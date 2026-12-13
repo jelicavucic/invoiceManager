@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-2026</id>
+<client>
+<name>Balkan Trade</name>
+<jib>4400987650002</jib>
+<email>fakture@balkantrade.com</email>
+</client>
+<date>2026-05-24</date>
+<currency>CHF</currency>
+<items>
+<item><description>Transport</description><quantity>2</quantity><unitPrice>134.33</unitPrice></item><item><description>Licenca softvera</description><quantity>2</quantity><unitPrice>106.88</unitPrice></item>
+</items>
+</invoice>

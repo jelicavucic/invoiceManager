@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+<id>INV-2026-2089</id>
+<client>
+<name>Agro Impex</name>
+<jib>4400777770007</jib>
+<email>fakture@agroimpex.com</email>
+</client>
+<date>2025-09-10</date>
+<currency>CHF</currency>
+<items>
+<item><description>Dizajn usluge</description><quantity>1</quantity><unitPrice>117.32</unitPrice></item><item><description>Transport</description><quantity>11</quantity><unitPrice>190.66</unitPrice></item><item><description>Dizajn usluge</description><quantity>3</quantity><unitPrice>58.49</unitPrice></item>
+</items>
+</invoice>
